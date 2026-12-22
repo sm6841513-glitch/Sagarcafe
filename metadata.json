@@ -1,0 +1,6 @@
+{
+  "name": "Frame & Roast",
+  "description": "Cinematic café portrait prompt studio with face-reference photo analysis, lighting moodboards, and copy-ready photography prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
